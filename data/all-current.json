@@ -1,5 +1,320 @@
 [
   {
+    "id": 388859,
+    "dokumentidentifikation": "EMN-2026-000070/65",
+    "dokumenttitel": "Morten Nystrup er ny direktør i Erhverv Aarhus",
+    "dokumentnr": "16592301",
+    "brevdato": "2026-12-01T00:00:00",
+    "journalDate": "2026-12-01T11:51:03",
+    "sagsnr": "EMN-2026-000070",
+    "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-01",
+    "_status": "new"
+  },
+  {
+    "id": 388858,
+    "dokumentidentifikation": "EMN-2026-000073/347",
+    "dokumenttitel": "Fra Social- og Boligstyrelsen til kommunerne: Forebyggelsesområder pr. 1. december 2026",
+    "dokumentnr": "16591857",
+    "brevdato": "2026-12-01T09:58:49",
+    "journalDate": "2026-12-01T10:48:52",
+    "sagsnr": "EMN-2026-000073",
+    "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-01",
+    "_status": "new"
+  },
+  {
+    "id": 388857,
+    "dokumentidentifikation": "EMN-2026-000073/344",
+    "dokumenttitel": "Fra Social- og Boligstyrelsen til kommunerne: Liste over kombineret udlejning pr. 1. december 2026",
+    "dokumentnr": "16591853",
+    "brevdato": "2026-12-01T09:58:45",
+    "journalDate": "2026-12-01T10:48:01",
+    "sagsnr": "EMN-2026-000073",
+    "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-01",
+    "_status": "new"
+  },
+  {
+    "id": 388856,
+    "dokumentidentifikation": "EMN-2026-000073/341",
+    "dokumenttitel": "Fra Social- og Boligstyrelsen til kommunerne: Omdannelsesområder pr. 1. december 2026",
+    "dokumentnr": "16591844",
+    "brevdato": "2026-12-01T09:58:28",
+    "journalDate": "2026-12-01T10:46:56",
+    "sagsnr": "EMN-2026-000073",
+    "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-01",
+    "_status": "new"
+  },
+  {
+    "id": 388855,
+    "dokumentidentifikation": "EMN-2026-000073/338",
+    "dokumenttitel": "Fra Social- og Boligstyrelsen til kommunerne: Parallelsamfund pr. 1. december 2026",
+    "dokumentnr": "16591840",
+    "brevdato": "2026-12-01T09:58:05",
+    "journalDate": "2026-12-01T10:46:40",
+    "sagsnr": "EMN-2026-000073",
+    "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-01",
+    "_status": "new"
+  },
+  {
+    "id": 388854,
+    "dokumentidentifikation": "EMN-2026-000073/335",
+    "dokumenttitel": "Fra Social- og Boligstyrelsen til kommunerne: Udsatte boligområder pr. 1. december 2026",
+    "dokumentnr": "16591836",
+    "brevdato": "2026-12-01T09:57:56",
+    "journalDate": "2026-12-01T10:46:19",
+    "sagsnr": "EMN-2026-000073",
+    "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-01",
+    "_status": "new"
+  },
+  {
+    "id": 388853,
+    "dokumentidentifikation": "EMN-2026-000070/62",
+    "dokumenttitel": "Invitation til arrangement om AI og fremtidens borgervendte service",
+    "dokumentnr": "16591754",
+    "brevdato": "2026-11-30T00:00:00",
+    "journalDate": "2026-12-01T10:33:07",
+    "sagsnr": "EMN-2026-000070",
+    "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-01",
+    "_status": "new"
+  },
+  {
+    "id": 388852,
+    "dokumentidentifikation": "AKT-2026-002193/1",
+    "dokumenttitel": "Formel anmodning om aktindsigt og bevaring af dokumentation – Pfizer, pandemihåndteringen og nordiske myndigheders ansvar – CFP-INNSYN-2026-DK-001",
+    "dokumentnr": "16591435",
+    "brevdato": "2026-11-30T00:00:00",
+    "journalDate": "2026-12-01T09:47:37",
+    "sagsnr": "AKT-2026-002193",
+    "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Kommunikation og Fælles Platforme",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-01",
+    "_status": "new"
+  },
+  {
+    "id": 388850,
+    "dokumentidentifikation": "EMN-2026-000073/333",
+    "dokumenttitel": "Invitation til Aarhus Byråd: Burning Horse – oplev en brændende lerskulptur i vintermørket",
+    "dokumentnr": "16588958",
+    "brevdato": "2026-11-30T13:41:56",
+    "journalDate": "2026-11-30T14:23:26",
+    "sagsnr": "EMN-2026-000073",
+    "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388845,
+    "dokumentidentifikation": "EMN-2026-000070/61",
+    "dokumenttitel": "Ang. Lokalplan 1230, parcelhusgrunde i Kolt-Hasselager - Forslag EMN-2026-010357",
+    "dokumentnr": "16585521",
+    "brevdato": "2026-11-28T00:00:00",
+    "journalDate": "2026-11-30T09:28:13",
+    "sagsnr": "EMN-2026-000070",
+    "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388849,
+    "dokumentidentifikation": "GEO-2026-008660/22",
+    "dokumenttitel": "Orientering om tidsforløb vedr. opgravning af olietank og jord, Stejlagervej 5",
+    "dokumentnr": "16586245",
+    "brevdato": "2026-11-23T00:00:00",
+    "journalDate": "2026-11-30T10:39:11",
+    "sagsnr": "GEO-2026-008660",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388848,
+    "dokumentidentifikation": "GEO-2026-008660/20",
+    "dokumenttitel": "Notat om oprensning af olieforurening efter olietank, Stejlagervej 5",
+    "dokumentnr": "16586218",
+    "brevdato": "2026-11-23T00:00:00",
+    "journalDate": "2026-11-30T10:37:14",
+    "sagsnr": "GEO-2026-008660",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388847,
+    "dokumentidentifikation": "GEO-2013-035007/695",
+    "dokumenttitel": "Fra rådgiver, ingen bemærkninger til § 8-udkast, opførelse af legeredskaber, Kongevellen 2D",
+    "dokumentnr": "16585654",
+    "brevdato": "2026-11-27T00:00:00",
+    "journalDate": "2026-11-30T09:44:23",
+    "sagsnr": "GEO-2013-035007",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388846,
+    "dokumentidentifikation": "GEO-2013-035007/694",
+    "dokumenttitel": "Fra bygherre, ingen bemærkninger til § 8-udkast, opførelse af legeredskaber, Kongevellen 2D",
+    "dokumentnr": "16585538",
+    "brevdato": "2026-11-27T00:00:00",
+    "journalDate": "2026-11-30T09:43:28",
+    "sagsnr": "GEO-2013-035007",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388844,
+    "dokumentidentifikation": "GEO-2026-008706/6",
+    "dokumenttitel": "Fra bobestyrer, kvittering for ikke-påbud ifm konstateret forurening, Vagtelvej 5B",
+    "dokumentnr": "16585383",
+    "brevdato": "2026-11-27T00:00:00",
+    "journalDate": "2026-11-30T09:15:03",
+    "sagsnr": "GEO-2026-008706",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388843,
+    "dokumentidentifikation": "GEO-2024-191277/238",
+    "dokumenttitel": "Supplerende analyser - Jordflytning B13 - Oceanvej",
+    "dokumentnr": "16584832",
+    "brevdato": "2026-11-25T00:00:00",
+    "journalDate": "2026-11-30T07:39:22",
+    "sagsnr": "GEO-2024-191277",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388842,
+    "dokumentidentifikation": "GEO-2024-191277/237",
+    "dokumenttitel": "Supplerende oplysninger om jordflytning - B13 - Oceanvej",
+    "dokumentnr": "16584825",
+    "brevdato": "2026-11-25T00:00:00",
+    "journalDate": "2026-11-30T07:38:07",
+    "sagsnr": "GEO-2024-191277",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388841,
+    "dokumentidentifikation": "GEO-2024-191277/235",
+    "dokumenttitel": "Situationsplan med prøvefelter - Jordflytning - B13",
+    "dokumentnr": "16584822",
+    "brevdato": "2026-11-25T00:00:00",
+    "journalDate": "2026-11-30T07:37:28",
+    "sagsnr": "GEO-2024-191277",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388840,
+    "dokumentidentifikation": "GEO-2019-082777/75",
+    "dokumenttitel": "Korrespondance med entprenør - Analyseresultater - Jordprøver fra Jens Juuls Vej 38, Viby",
+    "dokumentnr": "16584818",
+    "brevdato": "2026-11-26T00:00:00",
+    "journalDate": "2026-11-30T07:32:47",
+    "sagsnr": "GEO-2019-082777",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388839,
+    "dokumentidentifikation": "GEO-2026-008844/2",
+    "dokumenttitel": "Hovvejen 65 - spild med hydraulikolie - notat fremsendes så snart muligt",
+    "dokumentnr": "16584792",
+    "brevdato": "2026-11-27T00:00:00",
+    "journalDate": "2026-11-30T07:25:10",
+    "sagsnr": "GEO-2026-008844",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-30",
+    "_status": "new"
+  },
+  {
+    "id": 388829,
+    "dokumentidentifikation": "EMN-2026-013526/1",
+    "dokumenttitel": "SV: Oplæg til møde med borgmesteren 30.11.26",
+    "dokumentnr": "16583045",
+    "brevdato": "2026-11-27T00:00:00",
+    "journalDate": "2026-11-27T13:13:24",
+    "sagsnr": "EMN-2026-013526",
+    "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Erhverv og Bæredygtig Udvikling",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-11-27",
+    "_status": "new"
+  },
+  {
     "id": 388751,
     "dokumentidentifikation": "EMN-2026-000070/60",
     "dokumenttitel": "Erhverv Aarhus: Ny bestyrelse på plads i Erhverv Aarhus",
@@ -11,8 +326,7 @@
     "dokumenttype": "Indgående",
     "_department": "MBA-",
     "_department_name": "Borgmesterens Afdeling",
-    "_queried_date": "2026-11-27",
-    "_status": "new"
+    "_queried_date": "2026-11-27"
   },
   {
     "id": 388753,
@@ -26,8 +340,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-27",
-    "_status": "new"
+    "_queried_date": "2026-11-27"
   },
   {
     "id": 388752,
@@ -41,8 +354,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-27",
-    "_status": "new"
+    "_queried_date": "2026-11-27"
   },
   {
     "id": 388728,
@@ -53,6 +365,20 @@
     "journalDate": "2026-11-27T10:26:42",
     "sagsnr": "GEO-2026-007883",
     "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-27"
+  },
+  {
+    "id": 388828,
+    "dokumentidentifikation": "GEO-2013-035007/690",
+    "dokumenttitel": "Fra regionen, ingen bemærkninger til § 8-udkast, legeredskaber på Kongevellen 2D",
+    "dokumentnr": "16580357",
+    "brevdato": "2026-11-26T00:00:00",
+    "journalDate": "2026-11-27T08:53:05",
+    "sagsnr": "GEO-2013-035007",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
@@ -71,8 +397,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-27",
-    "_status": "new"
+    "_queried_date": "2026-11-27"
   },
   {
     "id": 388550,
@@ -114,8 +439,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388726,
@@ -129,8 +453,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388724,
@@ -144,8 +467,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388723,
@@ -159,8 +481,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388722,
@@ -171,6 +492,20 @@
     "journalDate": "2026-11-26T11:55:21",
     "sagsnr": "GEO-2021-038341",
     "ansvarligEnhed": "MTM-Forvaltningschef/Plan/Lokalplanlægning og VVM",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-26"
+  },
+  {
+    "id": 388811,
+    "dokumentidentifikation": "GEO-2026-007546/24",
+    "dokumenttitel": "T.o. udgår inden kortlægning iht. jordforureningsloven - Krabbesholms Alle 2, 8260 Viby J",
+    "dokumentnr": "16577026",
+    "brevdato": "2026-11-20T00:00:00",
+    "journalDate": "2026-11-26T11:51:48",
+    "sagsnr": "GEO-2026-007546",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
@@ -189,6 +524,20 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-26"
+  },
+  {
+    "id": 388810,
+    "dokumentidentifikation": "GEO-2019-082777/69",
+    "dokumenttitel": "Analyseresultater og anmodning om videre forløb - areal ud mod vej - jordprøver fra Jens Juuls Vej 38",
+    "dokumentnr": "16575924",
+    "brevdato": "2026-11-25T00:00:00",
+    "journalDate": "2026-11-26T10:28:00",
+    "sagsnr": "GEO-2019-082777",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
     "_queried_date": "2026-11-26",
     "_status": "new"
   },
@@ -204,8 +553,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388719,
@@ -219,8 +567,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388718,
@@ -234,8 +581,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388717,
@@ -249,8 +595,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388716,
@@ -264,8 +609,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388715,
@@ -279,8 +623,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388714,
@@ -294,8 +637,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388713,
@@ -309,8 +651,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388712,
@@ -321,6 +662,20 @@
     "journalDate": "2026-11-26T09:44:30",
     "sagsnr": "GEO-2024-194778",
     "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM 2",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-26"
+  },
+  {
+    "id": 388809,
+    "dokumentidentifikation": "GEO-2026-003800/14",
+    "dokumenttitel": "Vurdering af kortlægningsgrundlag, Smedetoften 4, 8380 Trige",
+    "dokumentnr": "16575375",
+    "brevdato": "2026-11-24T00:00:00",
+    "journalDate": "2026-11-26T09:35:20",
+    "sagsnr": "GEO-2026-003800",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
@@ -339,8 +694,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388696,
@@ -354,8 +708,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-26",
-    "_status": "new"
+    "_queried_date": "2026-11-26"
   },
   {
     "id": 388547,
@@ -425,8 +778,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388548,
@@ -443,6 +795,51 @@
     "_queried_date": "2026-11-25"
   },
   {
+    "id": 388803,
+    "dokumentidentifikation": "GEO-2026-007589/5",
+    "dokumenttitel": "T.o. udgår inden kortlægning iht. jordforureningsloven - Herredsvej 44C, 8210 Aarhus V",
+    "dokumentnr": "16573540",
+    "brevdato": "2026-11-12T00:00:00",
+    "journalDate": "2026-11-25T14:58:28",
+    "sagsnr": "GEO-2026-007589",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-25",
+    "_status": "new"
+  },
+  {
+    "id": 388802,
+    "dokumentidentifikation": "GEO-2025-007875/65",
+    "dokumenttitel": "Tranbjerggårdsvej - forespørgsel om opfyld af huller efter nedrivning af landbrugsbygninger",
+    "dokumentnr": "16573511",
+    "brevdato": "2026-11-23T00:00:00",
+    "journalDate": "2026-11-25T14:56:22",
+    "sagsnr": "GEO-2025-007875",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-25",
+    "_status": "new"
+  },
+  {
+    "id": 388801,
+    "dokumentidentifikation": "GEO-2026-008219/9",
+    "dokumenttitel": "Afgørelse om kortlægning på V1, Gammel Mosevej 13, 15 og 15A, 8462 Harlev J",
+    "dokumentnr": "16573184",
+    "brevdato": "2026-11-20T08:42:57",
+    "journalDate": "2026-11-25T14:26:34",
+    "sagsnr": "GEO-2026-008219",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-25",
+    "_status": "new"
+  },
+  {
     "id": 388694,
     "dokumentidentifikation": "GEO-2025-005922/68",
     "dokumenttitel": "mødereferat 24.11.2026",
@@ -454,8 +851,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388693,
@@ -469,8 +865,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388692,
@@ -484,8 +879,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388691,
@@ -499,8 +893,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388690,
@@ -514,8 +907,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388689,
@@ -529,8 +921,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388688,
@@ -544,8 +935,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388687,
@@ -559,8 +949,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388686,
@@ -571,6 +960,20 @@
     "journalDate": "2026-11-25T13:14:24",
     "sagsnr": "GEO-2025-005922",
     "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-25"
+  },
+  {
+    "id": 388800,
+    "dokumentidentifikation": "GEO-2013-033914/160",
+    "dokumenttitel": "Fra rådgiver, revideret § 8-ansøgning, anlægsarbejde ved udearealer i Juuls Passage, Mejlgade 35 mfl",
+    "dokumentnr": "16571994",
+    "brevdato": "2026-11-25T00:00:00",
+    "journalDate": "2026-11-25T12:44:19",
+    "sagsnr": "GEO-2013-033914",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
@@ -589,8 +992,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388684,
@@ -604,8 +1006,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388683,
@@ -619,8 +1020,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388682,
@@ -631,6 +1031,20 @@
     "journalDate": "2026-11-25T10:46:43",
     "sagsnr": "GEO-2026-005498",
     "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 1",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-25"
+  },
+  {
+    "id": 388799,
+    "dokumentidentifikation": "GEO-2013-033914/159",
+    "dokumenttitel": "Fra bygherre, status på § 8-ansøgning, anlægsarbejde ved udearealer, Juuls Passage, Mejlgade 35C mfl",
+    "dokumentnr": "16570007",
+    "brevdato": "2026-11-16T00:00:00",
+    "journalDate": "2026-11-25T09:25:16",
+    "sagsnr": "GEO-2013-033914",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
@@ -649,8 +1063,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-25",
-    "_status": "new"
+    "_queried_date": "2026-11-25"
   },
   {
     "id": 388538,
@@ -748,8 +1161,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388663,
@@ -763,8 +1175,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388662,
@@ -778,8 +1189,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388661,
@@ -793,8 +1203,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388660,
@@ -808,8 +1217,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388659,
@@ -823,8 +1231,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388658,
@@ -835,6 +1242,35 @@
     "journalDate": "2026-11-24T12:00:33",
     "sagsnr": "GEO-2025-002209",
     "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM 2",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-24"
+  },
+  {
+    "id": 388797,
+    "dokumentidentifikation": "GEO-2026-008361/20",
+    "dokumenttitel": "Fra regionen, orientering om kortlægning af delområde på V2, Østergårdsvej 104",
+    "dokumentnr": "16566087",
+    "brevdato": "2026-11-20T00:00:00",
+    "journalDate": "2026-11-24T11:33:04",
+    "sagsnr": "GEO-2026-008361",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-24",
+    "_status": "new"
+  },
+  {
+    "id": 388796,
+    "dokumentidentifikation": "GEO-2023-000761/136",
+    "dokumenttitel": "Korrespondance med rådgiver. Revision af §8 ansøgning Tove Ditlevsens Gade 69, Risskov. Byggefelt 13.",
+    "dokumentnr": "16565270",
+    "brevdato": "2026-11-24T00:00:00",
+    "journalDate": "2026-11-24T10:35:35",
+    "sagsnr": "GEO-2023-000761",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
@@ -853,8 +1289,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388656,
@@ -865,6 +1300,20 @@
     "journalDate": "2026-11-24T10:05:09",
     "sagsnr": "GEO-2016-025286",
     "ansvarligEnhed": "MTM-Vicedirektør/Byrum/Trafik og Vejdrift",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-24"
+  },
+  {
+    "id": 388795,
+    "dokumentidentifikation": "GEO-2023-000761/132",
+    "dokumenttitel": "Korrespondance med Region Midtjylland. Kvittering for modtagelse. Ny revision af §8 ansøgning Tove Ditlevsens Gade 69, Risskov. Byggefelt 13.",
+    "dokumentnr": "16564485",
+    "brevdato": "2026-11-24T00:00:00",
+    "journalDate": "2026-11-24T09:50:48",
+    "sagsnr": "GEO-2023-000761",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
@@ -883,6 +1332,35 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-24"
+  },
+  {
+    "id": 388794,
+    "dokumentidentifikation": "GEO-2013-026636/29",
+    "dokumenttitel": "Uddybende spørgsmål til revideret jordhåndteringsplan og §19-ansøgning, Lystrupvej 1E, 8240 Risskov",
+    "dokumentnr": "16563980",
+    "brevdato": "2026-11-23T00:00:00",
+    "journalDate": "2026-11-24T09:16:05",
+    "sagsnr": "GEO-2013-026636",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-24",
+    "_status": "new"
+  },
+  {
+    "id": 388793,
+    "dokumentidentifikation": "GEO-2013-026636/27",
+    "dokumenttitel": "Revideret oplæg jordhåndteringsplan og §19-ansøgning, Lystrupvej 1E, 8240 Risskov",
+    "dokumentnr": "16563968",
+    "brevdato": "2026-11-20T00:00:00",
+    "journalDate": "2026-11-24T09:14:31",
+    "sagsnr": "GEO-2013-026636",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
     "_queried_date": "2026-11-24",
     "_status": "new"
   },
@@ -898,8 +1376,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388653,
@@ -913,8 +1390,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388652,
@@ -928,8 +1404,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-24",
-    "_status": "new"
+    "_queried_date": "2026-11-24"
   },
   {
     "id": 388651,
@@ -940,6 +1415,35 @@
     "journalDate": "2026-11-24T08:21:09",
     "sagsnr": "GEO-2024-000603",
     "ansvarligEnhed": "MTM-By og Natur/Plan/VVM og Landskab",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-24"
+  },
+  {
+    "id": 388792,
+    "dokumentidentifikation": "GEO-2026-004682/30",
+    "dokumenttitel": "Fra rådgiver. Oprensning af olieforurening på Filippavej 47, Højbjerg",
+    "dokumentnr": "16562776",
+    "brevdato": "2026-11-23T00:00:00",
+    "journalDate": "2026-11-24T07:42:58",
+    "sagsnr": "GEO-2026-004682",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-24",
+    "_status": "new"
+  },
+  {
+    "id": 388791,
+    "dokumentidentifikation": "GEO-2023-000761/129",
+    "dokumenttitel": "Forespørgsel fra rådgiver. Revision af §8 ansøgning Tove Ditlevsens Gade 69, Risskov. Byggefelt 13.",
+    "dokumentnr": "16562745",
+    "brevdato": "2026-11-23T00:00:00",
+    "journalDate": "2026-11-24T07:38:27",
+    "sagsnr": "GEO-2023-000761",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
@@ -958,8 +1462,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388634,
@@ -973,8 +1476,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388633,
@@ -988,8 +1490,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388632,
@@ -1003,8 +1504,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388631,
@@ -1018,8 +1518,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388630,
@@ -1033,8 +1532,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388468,
@@ -1104,8 +1602,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388628,
@@ -1119,8 +1616,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388627,
@@ -1134,8 +1630,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388626,
@@ -1146,6 +1641,20 @@
     "journalDate": "2026-11-23T11:37:57",
     "sagsnr": "GEO-2024-206657",
     "ansvarligEnhed": "MTM-By og Natur/Byrum/Trafik og Vejdrift/Vejmyndighed",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-23"
+  },
+  {
+    "id": 388779,
+    "dokumentidentifikation": "GEO-2025-007721/14",
+    "dokumenttitel": "Fra regionen, orientering vedr. revideret undersøgelsesrapport, Degnebakken 24, 8210 Aarhus V",
+    "dokumentnr": "16559262",
+    "brevdato": "2026-11-17T00:00:00",
+    "journalDate": "2026-11-23T11:33:28",
+    "sagsnr": "GEO-2025-007721",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
@@ -1164,6 +1673,65 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-23"
+  },
+  {
+    "id": 388778,
+    "dokumentidentifikation": "GEO-2026-006729/17",
+    "dokumenttitel": "Foreløbigt notat - Oprensning af oliespild Egernvej 8, Højbjerg",
+    "dokumentnr": "16559047",
+    "brevdato": "2026-11-16T00:00:00",
+    "journalDate": "2026-11-23T11:17:24",
+    "sagsnr": "GEO-2026-006729",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-23",
+    "_status": "new"
+  },
+  {
+    "id": 388777,
+    "dokumentidentifikation": "GEO-2026-006729/16",
+    "dokumenttitel": "Orientering om afgravning - Egernvej 8 - spild med dieselolie",
+    "dokumentnr": "16559030",
+    "brevdato": "2026-11-09T00:00:00",
+    "journalDate": "2026-11-23T11:16:15",
+    "sagsnr": "GEO-2026-006729",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-23",
+    "_status": "new"
+  },
+  {
+    "id": 388776,
+    "dokumentidentifikation": "GEO-2026-008445/19",
+    "dokumenttitel": "Supplerende oplysninger ifm. opgravning og bortskaffelse af forurenet jord, Kærvej 38",
+    "dokumentnr": "16558946",
+    "brevdato": "2026-11-23T00:00:00",
+    "journalDate": "2026-11-23T11:09:21",
+    "sagsnr": "GEO-2026-008445",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-23",
+    "_status": "new"
+  },
+  {
+    "id": 388775,
+    "dokumentidentifikation": "GEO-2026-008445/16",
+    "dokumenttitel": "Afgrænsningsprøver ifm. opgravning og bortskaffelse af forurenet jord, Kærvej 38",
+    "dokumentnr": "16558940",
+    "brevdato": "2026-11-19T00:00:00",
+    "journalDate": "2026-11-23T11:08:59",
+    "sagsnr": "GEO-2026-008445",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
     "_queried_date": "2026-11-23",
     "_status": "new"
   },
@@ -1179,8 +1747,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-11-23",
-    "_status": "new"
+    "_queried_date": "2026-11-23"
   },
   {
     "id": 388206,
@@ -1208,6 +1775,20 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-23"
+  },
+  {
+    "id": 388774,
+    "dokumentidentifikation": "GEO-2026-008706/1",
+    "dokumenttitel": "Fra bobestyrer, orientering om konstateret forurening, Vagtelvej 5B, 8210 Aarhus V",
+    "dokumentnr": "16557351",
+    "brevdato": "2026-11-20T00:00:00",
+    "journalDate": "2026-11-23T10:04:23",
+    "sagsnr": "GEO-2026-008706",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
     "_queried_date": "2026-11-23",
     "_status": "new"
   },
@@ -1220,6 +1801,50 @@
     "journalDate": "2026-11-23T09:28:09",
     "sagsnr": "GEO-2025-008956",
     "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Planprocesser",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-23"
+  },
+  {
+    "id": 388773,
+    "dokumentidentifikation": "GEO-2019-082777/66",
+    "dokumenttitel": "Foreløbig tilbagemelding - Jens Juuls Vej 38 - jordforurening",
+    "dokumentnr": "16557088",
+    "brevdato": "2026-11-20T00:00:00",
+    "journalDate": "2026-11-23T09:14:15",
+    "sagsnr": "GEO-2019-082777",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-23",
+    "_status": "new"
+  },
+  {
+    "id": 388772,
+    "dokumentidentifikation": "GEO-2019-082777/64",
+    "dokumenttitel": "Forespørgsel om håndtering af forurening - Jens Juuls Vej 38 - jordforurening",
+    "dokumentnr": "16557081",
+    "brevdato": "2026-11-20T00:00:00",
+    "journalDate": "2026-11-23T09:13:42",
+    "sagsnr": "GEO-2019-082777",
+    "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand",
+    "dokumenttype": "Indgående",
+    "_department": "MTM-",
+    "_department_name": "Teknik og Miljø",
+    "_queried_date": "2026-11-23",
+    "_status": "new"
+  },
+  {
+    "id": 388771,
+    "dokumentidentifikation": "GEO-2026-008214/58",
+    "dokumenttitel": "Tilbagemelding vedr. tankoplysninger - forurening af parcelhusgrund; Junivej 39, 8210 Aarhus Vest",
+    "dokumentnr": "16490531",
+    "brevdato": "2026-11-04T00:00:00",
+    "journalDate": "2026-11-23T08:35:26",
+    "sagsnr": "GEO-2026-008214",
+    "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand",
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
