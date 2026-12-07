@@ -1,27 +1,63 @@
 {
-  "generated_at": "2026-12-04T16:39:03.809124+01:00",
+  "generated_at": "2026-12-07T21:29:02.231451+01:00",
   "timezone": "Europe/Copenhagen",
   "window_days": 10,
-  "window_start": "2026-11-25",
-  "window_end": "2026-12-04",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-07",
   "departments": {
     "MBA-": {
       "name": "Borgmesterens Afdeling",
-      "fetched_unique_posts_in_window": 18,
-      "new_or_changed_posts": 0
+      "fetched_unique_posts_in_window": 14,
+      "new_or_changed_posts": 4
     },
     "MTM-": {
       "name": "Teknik og Miljø",
-      "fetched_unique_posts_in_window": 84,
-      "new_or_changed_posts": 14
+      "fetched_unique_posts_in_window": 43,
+      "new_or_changed_posts": 5
     }
   },
   "checked_dates": [
     {
       "department": "MBA-",
       "department_name": "Borgmesterens Afdeling",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-07",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-04",
+      "count": 2
     },
     {
       "department": "MTM-",
@@ -39,25 +75,25 @@
       "department": "MTM-",
       "department_name": "Teknik og Miljø",
       "date": "2026-12-03",
-      "count": 6
+      "count": 7
     },
     {
       "department": "MBA-",
       "department_name": "Borgmesterens Afdeling",
       "date": "2026-12-02",
-      "count": 0
+      "count": 1
     },
     {
       "department": "MTM-",
       "department_name": "Teknik og Miljø",
       "date": "2026-12-02",
-      "count": 11
+      "count": 15
     },
     {
       "department": "MBA-",
       "department_name": "Borgmesterens Afdeling",
       "date": "2026-12-01",
-      "count": 8
+      "count": 9
     },
     {
       "department": "MTM-",
@@ -100,69 +136,48 @@
       "department_name": "Teknik og Miljø",
       "date": "2026-11-28",
       "count": 0
-    },
-    {
-      "department": "MBA-",
-      "department_name": "Borgmesterens Afdeling",
-      "date": "2026-11-27",
-      "count": 2
-    },
-    {
-      "department": "MTM-",
-      "department_name": "Teknik og Miljø",
-      "date": "2026-11-27",
-      "count": 5
-    },
-    {
-      "department": "MBA-",
-      "department_name": "Borgmesterens Afdeling",
-      "date": "2026-11-26",
-      "count": 2
-    },
-    {
-      "department": "MTM-",
-      "department_name": "Teknik og Miljø",
-      "date": "2026-11-26",
-      "count": 20
-    },
-    {
-      "department": "MBA-",
-      "department_name": "Borgmesterens Afdeling",
-      "date": "2026-11-25",
-      "count": 4
-    },
-    {
-      "department": "MTM-",
-      "department_name": "Teknik og Miljø",
-      "date": "2026-11-25",
-      "count": 21
     }
   ],
   "new_or_changed": [
     {
-      "id": 388927,
-      "dokumentidentifikation": "GEO-2025-000717/279",
-      "dokumenttitel": "Tangkrogen - kajakklub byggefelt",
-      "dokumentnr": "16599931",
-      "brevdato": "2026-12-01T00:00:00",
-      "journalDate": "2026-12-03T12:21:15",
-      "sagsnr": "GEO-2025-000717",
-      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM 2",
+      "id": 388958,
+      "dokumentidentifikation": "EMN-2026-000070/66",
+      "dokumenttitel": "Orientering af kommuner og regioner, KL, DR og Ankestyrelsen om donation af køretøjer til Ukraine((ISM) Id nr.: 4702867)",
+      "dokumentnr": "16605043",
+      "brevdato": "2026-12-04T00:00:00",
+      "journalDate": "2026-12-04T12:49:51",
+      "sagsnr": "EMN-2026-000070",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA",
       "dokumenttype": "Indgående",
-      "_department": "MTM-",
-      "_department_name": "Teknik og Miljø",
-      "_queried_date": "2026-12-03",
+      "_department": "MBA-",
+      "_department_name": "Borgmesterens Afdeling",
+      "_queried_date": "2026-12-04",
       "_status": "new"
     },
     {
-      "id": 388926,
-      "dokumentidentifikation": "GEO-2025-000717/277",
-      "dokumenttitel": "Tangkrogen - byggefelt kort",
-      "dokumentnr": "16599928",
+      "id": 388957,
+      "dokumentidentifikation": "EMN-2025-013557/124",
+      "dokumenttitel": "SV: Tak for sidst og faktura",
+      "dokumentnr": "16603515",
+      "brevdato": "2026-12-04T00:00:00",
+      "journalDate": "2026-12-04T10:41:36",
+      "sagsnr": "EMN-2025-013557",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Erhverv og Bæredygtig Udvikling",
+      "dokumenttype": "Indgående",
+      "_department": "MBA-",
+      "_department_name": "Borgmesterens Afdeling",
+      "_queried_date": "2026-12-04",
+      "_status": "new"
+    },
+    {
+      "id": 388954,
+      "dokumentidentifikation": "EMN-2026-014051/4",
+      "dokumenttitel": "Partshøring af VVM-screening Videresendt af Domi Bolig",
+      "dokumentnr": "16601214",
       "brevdato": "2026-12-03T00:00:00",
-      "journalDate": "2026-12-03T12:20:47",
-      "sagsnr": "GEO-2025-000717",
-      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM 2",
+      "journalDate": "2026-12-03T15:23:33",
+      "sagsnr": "EMN-2026-014051",
+      "ansvarligEnhed": "MTM-Fælles Stabe/Rådmandssekretariatet",
       "dokumenttype": "Indgående",
       "_department": "MTM-",
       "_department_name": "Teknik og Miljø",
@@ -170,74 +185,29 @@
       "_status": "new"
     },
     {
-      "id": 388925,
-      "dokumentidentifikation": "GEO-2026-008989/3",
-      "dokumenttitel": "Plananmodning",
-      "dokumentnr": "16599809",
-      "brevdato": "2026-12-03T00:00:00",
-      "journalDate": "2026-12-03T11:59:04",
-      "sagsnr": "GEO-2026-008989",
-      "ansvarligEnhed": "MTM-By og Natur/Plan/Proces og Jura",
-      "dokumenttype": "Indgående",
-      "_department": "MTM-",
-      "_department_name": "Teknik og Miljø",
-      "_queried_date": "2026-12-03",
-      "_status": "new"
-    },
-    {
-      "id": 388924,
-      "dokumentidentifikation": "GEO-2025-005887/112",
-      "dokumenttitel": "Udvikler bekræfter at have modtaget Vand, AAK's og AaV's bemærkninger, og har spørgsmål til næste leverance",
-      "dokumentnr": "16599617",
-      "brevdato": "2026-12-01T00:00:00",
-      "journalDate": "2026-12-03T11:37:08",
-      "sagsnr": "GEO-2025-005887",
-      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2",
-      "dokumenttype": "Indgående",
-      "_department": "MTM-",
-      "_department_name": "Teknik og Miljø",
-      "_queried_date": "2026-12-03",
-      "_status": "new"
-    },
-    {
-      "id": 388923,
-      "dokumentidentifikation": "GEO-2026-008877/4",
-      "dokumenttitel": "Fuldmagt",
-      "dokumentnr": "16599260",
+      "id": 388953,
+      "dokumentidentifikation": "EMN-2025-014509/67",
+      "dokumenttitel": "Notat vedr. kontor i City",
+      "dokumentnr": "16597784",
       "brevdato": "2026-12-02T00:00:00",
-      "journalDate": "2026-12-03T11:23:19",
-      "sagsnr": "GEO-2026-008877",
-      "ansvarligEnhed": "MTM-By og Natur/Plan/Proces og Jura",
+      "journalDate": "2026-12-02T17:12:36",
+      "sagsnr": "EMN-2025-014509",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Erhverv og Bæredygtig Udvikling",
       "dokumenttype": "Indgående",
-      "_department": "MTM-",
-      "_department_name": "Teknik og Miljø",
-      "_queried_date": "2026-12-03",
+      "_department": "MBA-",
+      "_department_name": "Borgmesterens Afdeling",
+      "_queried_date": "2026-12-02",
       "_status": "new"
     },
     {
-      "id": 388921,
-      "dokumentidentifikation": "GEO-2026-008877/3",
-      "dokumenttitel": "Plananmodning",
-      "dokumentnr": "16589286",
-      "brevdato": "2026-11-24T00:00:00",
-      "journalDate": "2026-12-03T11:22:42",
-      "sagsnr": "GEO-2026-008877",
-      "ansvarligEnhed": "MTM-By og Natur/Plan/Proces og Jura",
-      "dokumenttype": "Indgående",
-      "_department": "MTM-",
-      "_department_name": "Teknik og Miljø",
-      "_queried_date": "2026-12-03",
-      "_status": "new"
-    },
-    {
-      "id": 388908,
-      "dokumentidentifikation": "GEO-2021-010202/233",
-      "dokumenttitel": "Mail fra rådgiver vedr. afklaring mht. politisk behandling af sagen",
-      "dokumentnr": "16596937",
-      "brevdato": "2026-12-01T00:00:00",
-      "journalDate": "2026-12-02T14:16:27",
-      "sagsnr": "GEO-2021-010202",
-      "ansvarligEnhed": "MTM-Forvaltningschef/Plan/Lokalplanlægning og VVM",
+      "id": 388952,
+      "dokumentidentifikation": "GEO-2025-003408/31",
+      "dokumenttitel": "Landinspektørens bud på tidshorisont, hvis GST tillader ejerlejlighedsopdeling",
+      "dokumentnr": "16597365",
+      "brevdato": "2026-11-20T00:00:00",
+      "journalDate": "2026-12-02T15:32:59",
+      "sagsnr": "GEO-2025-003408",
+      "ansvarligEnhed": "MTM-Aarhus Ejendomme/Ejendomsportefølje/Udlejning almene boliger",
       "dokumenttype": "Indgående",
       "_department": "MTM-",
       "_department_name": "Teknik og Miljø",
@@ -245,29 +215,14 @@
       "_status": "new"
     },
     {
-      "id": 388907,
-      "dokumentidentifikation": "GEO-2021-010202/232",
-      "dokumenttitel": "Mail fra rådgiver om status mht. levering af tilrettet materiale og genvurdering i Natur",
-      "dokumentnr": "16596914",
-      "brevdato": "2026-12-01T00:00:00",
-      "journalDate": "2026-12-02T14:15:18",
-      "sagsnr": "GEO-2021-010202",
-      "ansvarligEnhed": "MTM-Forvaltningschef/Plan/Lokalplanlægning og VVM",
-      "dokumenttype": "Indgående",
-      "_department": "MTM-",
-      "_department_name": "Teknik og Miljø",
-      "_queried_date": "2026-12-02",
-      "_status": "new"
-    },
-    {
-      "id": 388906,
-      "dokumentidentifikation": "GEO-2026-008413/6",
-      "dokumenttitel": "Approbation 1977. Dokumentation på at Aarhus Vand er involveret i projektet",
-      "dokumentnr": "16596697",
+      "id": 388951,
+      "dokumentidentifikation": "EMN-2026-013991/1",
+      "dokumenttitel": "Anmodning om starthjælp til Skåde Skole",
+      "dokumentnr": "16597060",
       "brevdato": "2026-12-02T00:00:00",
-      "journalDate": "2026-12-02T13:38:54",
-      "sagsnr": "GEO-2026-008413",
-      "ansvarligEnhed": "MTM-By og Natur/Byrum/Byggemodning og Bydesign",
+      "journalDate": "2026-12-02T14:35:55",
+      "sagsnr": "EMN-2026-013991",
+      "ansvarligEnhed": "MTM-Fælles Stabe/Rådmandssekretariatet",
       "dokumenttype": "Indgående",
       "_department": "MTM-",
       "_department_name": "Teknik og Miljø",
@@ -275,14 +230,14 @@
       "_status": "new"
     },
     {
-      "id": 388905,
-      "dokumentidentifikation": "GEO-2023-001686/389",
-      "dokumenttitel": "Vindmøller ved Vosnæs",
-      "dokumentnr": "16594801",
-      "brevdato": "2026-10-29T00:00:00",
-      "journalDate": "2026-12-02T09:43:37",
-      "sagsnr": "GEO-2023-001686",
-      "ansvarligEnhed": "MTM-Forvaltningschef/Plan/Lokalplanlægning og VVM",
+      "id": 388950,
+      "dokumentidentifikation": "EMN-2026-013990/1",
+      "dokumenttitel": "Overgang ved Torsøvej Station",
+      "dokumentnr": "16597019",
+      "brevdato": "2026-12-02T00:00:00",
+      "journalDate": "2026-12-02T14:28:39",
+      "sagsnr": "EMN-2026-013990",
+      "ansvarligEnhed": "MTM-Fælles Stabe/Rådmandssekretariatet",
       "dokumenttype": "Indgående",
       "_department": "MTM-",
       "_department_name": "Teknik og Miljø",
@@ -290,14 +245,14 @@
       "_status": "new"
     },
     {
-      "id": 388904,
-      "dokumentidentifikation": "GEO-2023-003263/36",
-      "dokumenttitel": "Re: SV: artikel til Tranbjerg Tidende",
-      "dokumentnr": "16594772",
-      "brevdato": "2026-09-29T00:00:00",
-      "journalDate": "2026-12-02T09:41:13",
-      "sagsnr": "GEO-2023-003263",
-      "ansvarligEnhed": "MTM-Forvaltningschef/Plan og Byggeri/Lokalplanlægning og VVM",
+      "id": 388949,
+      "dokumentidentifikation": "EMN-2026-013982/1",
+      "dokumenttitel": "Opbakning til etablering af bussluse og trafikøer i Åbyhøj",
+      "dokumentnr": "16596287",
+      "brevdato": "2026-12-02T00:00:00",
+      "journalDate": "2026-12-02T13:00:51",
+      "sagsnr": "EMN-2026-013982",
+      "ansvarligEnhed": "MTM-Fælles Stabe/Rådmandssekretariatet",
       "dokumenttype": "Indgående",
       "_department": "MTM-",
       "_department_name": "Teknik og Miljø",
@@ -305,48 +260,18 @@
       "_status": "new"
     },
     {
-      "id": 388903,
-      "dokumentidentifikation": "GEO-2023-003263/32",
-      "dokumenttitel": "SV: artikel til Tranbjerg Tidende",
-      "dokumentnr": "16594767",
-      "brevdato": "2026-09-29T00:00:00",
-      "journalDate": "2026-12-02T09:40:47",
-      "sagsnr": "GEO-2023-003263",
-      "ansvarligEnhed": "MTM-Forvaltningschef/Plan og Byggeri/Lokalplanlægning og VVM",
+      "id": 388948,
+      "dokumentidentifikation": "EMN-2026-000073/350",
+      "dokumenttitel": "Meningstilkendegivelse til Aarhus Byråd om trafik-ø i Åbyhøj",
+      "dokumentnr": "16593268",
+      "brevdato": "2026-12-01T13:32:51",
+      "journalDate": "2026-12-01T14:03:26",
+      "sagsnr": "EMN-2026-000073",
+      "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura",
       "dokumenttype": "Indgående",
-      "_department": "MTM-",
-      "_department_name": "Teknik og Miljø",
-      "_queried_date": "2026-12-02",
-      "_status": "new"
-    },
-    {
-      "id": 388902,
-      "dokumentidentifikation": "GEO-2023-003263/31",
-      "dokumenttitel": "SV: Invitation til markvandring den 23. september",
-      "dokumentnr": "16594755",
-      "brevdato": "2026-09-23T00:00:00",
-      "journalDate": "2026-12-02T09:38:27",
-      "sagsnr": "GEO-2023-003263",
-      "ansvarligEnhed": "MTM-Forvaltningschef/Plan og Byggeri/Lokalplanlægning og VVM",
-      "dokumenttype": "Indgående",
-      "_department": "MTM-",
-      "_department_name": "Teknik og Miljø",
-      "_queried_date": "2026-12-02",
-      "_status": "new"
-    },
-    {
-      "id": 388901,
-      "dokumentidentifikation": "GEO-2023-003263/29",
-      "dokumenttitel": "Markvandring den 23. september",
-      "dokumentnr": "16594738",
-      "brevdato": "2026-09-21T00:00:00",
-      "journalDate": "2026-12-02T09:36:20",
-      "sagsnr": "GEO-2023-003263",
-      "ansvarligEnhed": "MTM-Forvaltningschef/Plan og Byggeri/Lokalplanlægning og VVM",
-      "dokumenttype": "Indgående",
-      "_department": "MTM-",
-      "_department_name": "Teknik og Miljø",
-      "_queried_date": "2026-12-02",
+      "_department": "MBA-",
+      "_department_name": "Borgmesterens Afdeling",
+      "_queried_date": "2026-12-01",
       "_status": "new"
     }
   ],
