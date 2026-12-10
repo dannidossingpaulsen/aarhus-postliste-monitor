@@ -1,145 +1,144 @@
 {
-  "generated_at": "2026-12-09T23:00:10.864455+01:00",
+  "generated_at": "2026-12-11T00:43:53.096754+01:00",
   "timezone": "Europe/Copenhagen",
   "window_days": 10,
-  "window_start": "2026-11-30",
-  "window_end": "2026-12-09",
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-11",
   "departments": {
     "MBA-": {
       "name": "Borgmesterens Afdeling",
-      "fetched_unique_posts_in_window": 2,
+      "fetched_unique_posts_in_window": 3,
       "new_or_changed_posts": 0
     },
     "MTM-": {
       "name": "Teknik og Miljø",
-      "fetched_unique_posts_in_window": 30,
+      "fetched_unique_posts_in_window": 85,
       "new_or_changed_posts": 0
     }
   },
   "checked_dates": [
     {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-11",
+      "count": 0
+    },
+    {
       "department": "MTM-",
       "department_name": "Teknik og Miljø",
-      "date": "2026-12-01",
-      "count": 11
+      "date": "2026-12-11",
+      "count": 0
     },
     {
       "department": "MBA-",
       "department_name": "Borgmesterens Afdeling",
-      "date": "2026-11-30",
+      "date": "2026-12-10",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-10",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-09",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-09",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-08",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-08",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-07",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-07",
+      "count": 17
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-04",
       "count": 2
     },
     {
       "department": "MTM-",
       "department_name": "Teknik og Miljø",
-      "date": "2026-11-30",
-      "count": 19
+      "date": "2026-12-04",
+      "count": 26
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-03",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-03",
+      "count": 11
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-02",
+      "count": 1
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-02",
+      "count": 31
     }
   ],
   "new_or_changed": [],
-  "errors": [
-    {
-      "department": "MBA-",
-      "date": "2026-12-09",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MBA-&datetime=2026-12-09&type=indgaende-dokument"
-    },
-    {
-      "department": "MTM-",
-      "date": "2026-12-09",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MTM-&datetime=2026-12-09&type=indgaende-dokument"
-    },
-    {
-      "department": "MBA-",
-      "date": "2026-12-08",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MBA-&datetime=2026-12-08&type=indgaende-dokument"
-    },
-    {
-      "department": "MTM-",
-      "date": "2026-12-08",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MTM-&datetime=2026-12-08&type=indgaende-dokument"
-    },
-    {
-      "department": "MBA-",
-      "date": "2026-12-07",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MBA-&datetime=2026-12-07&type=indgaende-dokument"
-    },
-    {
-      "department": "MTM-",
-      "date": "2026-12-07",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MTM-&datetime=2026-12-07&type=indgaende-dokument"
-    },
-    {
-      "department": "MBA-",
-      "date": "2026-12-06",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MBA-&datetime=2026-12-06&type=indgaende-dokument"
-    },
-    {
-      "department": "MTM-",
-      "date": "2026-12-06",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MTM-&datetime=2026-12-06&type=indgaende-dokument"
-    },
-    {
-      "department": "MBA-",
-      "date": "2026-12-05",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MBA-&datetime=2026-12-05&type=indgaende-dokument"
-    },
-    {
-      "department": "MTM-",
-      "date": "2026-12-05",
-      "error": "<HTTPError 502: 'Bad Gateway'>",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MTM-&datetime=2026-12-05&type=indgaende-dokument"
-    },
-    {
-      "department": "MBA-",
-      "date": "2026-12-04",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MBA-&datetime=2026-12-04&type=indgaende-dokument"
-    },
-    {
-      "department": "MTM-",
-      "date": "2026-12-04",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MTM-&datetime=2026-12-04&type=indgaende-dokument"
-    },
-    {
-      "department": "MBA-",
-      "date": "2026-12-03",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MBA-&datetime=2026-12-03&type=indgaende-dokument"
-    },
-    {
-      "department": "MTM-",
-      "date": "2026-12-03",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MTM-&datetime=2026-12-03&type=indgaende-dokument"
-    },
-    {
-      "department": "MBA-",
-      "date": "2026-12-02",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MBA-&datetime=2026-12-02&type=indgaende-dokument"
-    },
-    {
-      "department": "MTM-",
-      "date": "2026-12-02",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MTM-&datetime=2026-12-02&type=indgaende-dokument"
-    },
-    {
-      "department": "MBA-",
-      "date": "2026-12-01",
-      "error": "TimeoutError('The read operation timed out')",
-      "url": "https://backoffice.aarhus-posterlist.kommuneplatformen.dk/api/PosterListe/GetAllPosts?department=MBA-&datetime=2026-12-01&type=indgaende-dokument"
-    }
-  ],
-  "technical_status": "partial"
+  "errors": [],
+  "technical_status": "ok"
 }
