@@ -22968,5 +22968,1365 @@
       "sagsnr": "GEO-2013-033822",
       "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
     }
+  },
+  "id:389753": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "SV: Høring, tilslutningstilladelse på fabrik til kødproduktion",
+      "journalDate": "2026-12-16T13:49:20",
+      "sagsnr": "GEO-2026-007852",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389752": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse om byggestøj, Borumvej 61, 8381 Tilst 2026",
+      "journalDate": "2026-12-16T12:59:01",
+      "sagsnr": "GEO-2026-009342",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389736": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Provsteparken Grundejerforening - henvendelse om beredskabsmøde",
+      "journalDate": "2026-12-15T13:34:08",
+      "sagsnr": "EMN-2026-014815",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA"
+    }
+  },
+  "id:389734": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Re: Afklaring af aktindsigt i DPIA mv. - Aarhus Kommune",
+      "journalDate": "2026-12-15T12:08:07",
+      "sagsnr": "AKT-2026-002321",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Kommunikation og Fælles Platforme"
+    }
+  },
+  "id:389733": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Anmodning om aktindsigt i DPIA mv. - Aarhus Kommune",
+      "journalDate": "2026-12-15T12:06:56",
+      "sagsnr": "AKT-2026-002321",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Kommunikation og Fælles Platforme"
+    }
+  },
+  "id:389732": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Anmodning om aktindsigt – Softwareaftaler og IT-systemer",
+      "journalDate": "2026-12-15T12:03:41",
+      "sagsnr": "AKT-2026-002319",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Kommunikation og Fælles Platforme"
+    }
+  },
+  "id:389727": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse til Aarhus Byråd fra Gellerupparkens afdelingsbestyrelse vedr. temadrøftelsen om udsatte boligområder onsdag den 16. december 2026",
+      "journalDate": "2026-12-15T08:57:55",
+      "sagsnr": "EMN-2026-000073",
+      "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura"
+    }
+  },
+  "id:389742": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Kvittering for modtagelse af projektforslag",
+      "journalDate": "2026-12-15T15:56:43",
+      "sagsnr": "GEO-2026-009319",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389741": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fremsendelse af Fase 2 projektforslag varmepumper i Sabro",
+      "journalDate": "2026-12-15T15:45:36",
+      "sagsnr": "GEO-2026-009319",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389740": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Re: Kvittering for klage over støjgener samt ønske om supplerende oplysninger",
+      "journalDate": "2026-12-15T14:34:35",
+      "sagsnr": "GEO-2026-009276",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389739": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse om luft forurening i 8330 Beder 2026",
+      "journalDate": "2026-12-15T14:01:00",
+      "sagsnr": "GEO-2026-000066",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389738": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fremsendelse af Fase 2 projektforslag varmepumper i Harlev",
+      "journalDate": "2026-12-15T13:44:11",
+      "sagsnr": "GEO-2026-009308",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389737": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fwd: Afmelding af brændeovn efter: Fristforlængelse til udskiftning af ældre brændeovn/pejseindsats, Græsvangen 81, 8381 Tilst",
+      "journalDate": "2026-12-15T13:40:37",
+      "sagsnr": "GEO-2025-009122",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389735": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fremsendelse af Fase 2 projektforslag transmissionsledning Sabro",
+      "journalDate": "2026-12-15T13:22:05",
+      "sagsnr": "GEO-2026-009304",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389731": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "svar fra Bennu jf. Bygherre orientering om klager over musik fra byggepladsen på Nordlandsvej",
+      "journalDate": "2026-12-15T11:25:12",
+      "sagsnr": "GEO-2026-007849",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389730": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fwd: Haster! Vedrørende byggeri i Fredensgade",
+      "journalDate": "2026-12-15T09:40:26",
+      "sagsnr": "GEO-2024-000804",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389729": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Kvittering for henvendelsen om støjgener samt ønske om supplerende oplysninger, Peter Sabroes Gade 35, 8000 Aarhus C 2026",
+      "journalDate": "2026-12-15T09:05:44",
+      "sagsnr": "GEO-2026-009276",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389728": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse om støjgener fra Coffee & Waffle House, Tordenskjoldsgade 34, 8200 Aarhus N 2026",
+      "journalDate": "2026-12-15T09:03:37",
+      "sagsnr": "GEO-2026-009279",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389726": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Rapport AR-26-CG-26117484-01 vedr. TheGym - Indendørs bassin att: Mia Sofia  Asmussen",
+      "journalDate": "2026-12-15T08:56:14",
+      "sagsnr": "GEO-2025-000710",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389725": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Re: kvittering for modtaget af klage, SV:FORMEL STØJKLAGE – ØNSKE OM KONKRET INDGRIBENt",
+      "journalDate": "2026-12-15T08:54:53",
+      "sagsnr": "GEO-2026-007849",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389724": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Beskriver overdimensionering fra 2017",
+      "journalDate": "2026-12-15T08:54:23",
+      "sagsnr": "GEO-2015-007973",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389723": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Re: Manglende månedsrapporter 2026",
+      "journalDate": "2026-12-15T08:52:38",
+      "sagsnr": "GEO-2017-051816",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389722": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse om byggestøj på Byvangs Allé 4, 8260 Viby J 2026",
+      "journalDate": "2026-12-15T08:47:25",
+      "sagsnr": "GEO-2026-009277",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389720": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse om støjgener  fra byggeplads 2026",
+      "journalDate": "2026-12-15T08:34:40",
+      "sagsnr": "GEO-2026-009276",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389719": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse om støjgener fra byggeplads 2026",
+      "journalDate": "2026-12-15T08:34:10",
+      "sagsnr": "GEO-2026-009276",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389721": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Kvittering fra rådgiver. Bemærkninger til oprensning af forurenet jord, Flinthøj 8, 8520 Lystrup, matr.nr. 16ak Lystrup By, Elsted",
+      "journalDate": "2026-12-15T06:35:49",
+      "sagsnr": "GEO-2026-000564",
+      "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389702": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse til By- og Planudvalget vedr. ny kollektiv trafikstruktur",
+      "journalDate": "2026-12-14T11:48:30",
+      "sagsnr": "EMN-2026-000070",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA"
+    }
+  },
+  "id:389699": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Re: VS: Forespørgsel: Kort borgmester-hilsen til gratis, non-profit Aarhus-flipperspil",
+      "journalDate": "2026-12-14T10:49:57",
+      "sagsnr": "AKT-2026-002302",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Kommunikation og Fælles Platforme"
+    }
+  },
+  "id:389697": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Forespørgsel: Kort borgmester-hilsen til gratis, non-profit Aarhus-flipperspil",
+      "journalDate": "2026-12-14T10:43:31",
+      "sagsnr": "AKT-2026-002302",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Kommunikation og Fælles Platforme"
+    }
+  },
+  "id:389696": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Meningstilkendegivelse til Aarhus Byråd vedr. planer for etablering af trafikøer i Åbyhøj-Hasle",
+      "journalDate": "2026-12-14T10:41:03",
+      "sagsnr": "EMN-2026-000073",
+      "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura"
+    }
+  },
+  "id:389695": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Aktindsigt: Idriftsættelse af rødkørselskameraer",
+      "journalDate": "2026-12-14T10:33:53",
+      "sagsnr": "AKT-2026-002301",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Kommunikation og Fælles Platforme"
+    }
+  },
+  "id:389709": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Meddelt tilladelse til Nytårsløb i Kolt, 8361 Hasselager 2026",
+      "journalDate": "2026-12-14T15:18:40",
+      "sagsnr": "GEO-2025-007340",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389708": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Tilbagemelding fra grundejer vedr. Chr. X’s Vej 97, 8260 Viby J",
+      "journalDate": "2026-12-14T15:10:24",
+      "sagsnr": "GEO-2026-007890",
+      "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389707": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Ansøgning om tilslutningstilladelse på restaurant 2026",
+      "journalDate": "2026-12-14T15:07:37",
+      "sagsnr": "GEO-2026-000066",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389671": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "THM spa april Momentet,56508-56510/23",
+      "journalDate": "2026-12-14T14:22:49",
+      "sagsnr": "GEO-2023-005046",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389674": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "VS: Varsling af skydetider Østerhede Skydebane 1. halvår 2027 [RELEASABLE TO INTERNET TRANSMISSION]",
+      "journalDate": "2026-12-14T14:13:33",
+      "sagsnr": "GEO-2013-029732",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389706": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": " HASTER – Opfølgning på S2026-28704 / S2026-29988 – Bytoften: Manglende tilsyn, alvorlige støjgener, gentagne løfter fra Pilea/URBN og krav om handling",
+      "journalDate": "2026-12-14T14:13:11",
+      "sagsnr": "GEO-2026-002627",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389705": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "svar fra bygherre_SV: Orientering om  klage  over byggegener ved byggeplads på lottesvej 14",
+      "journalDate": "2026-12-14T13:48:31",
+      "sagsnr": "GEO-2026-009017",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389672": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Re: Forespørgsel om anvendelsesmuligheder – Borumvej 61, 8381 Tilst (matr.nr. 1v og 5ca, Mundelstrup By, Fårup)",
+      "journalDate": "2026-12-14T13:17:55",
+      "sagsnr": "GEO-2013-027420",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389704": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Vedr. Jens Olsens Vej 13 - anmodning vedr. jordflytninger",
+      "journalDate": "2026-12-14T11:53:37",
+      "sagsnr": "GEO-2013-031155",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389703": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Oplysninger om prøvetagning m.m. - FlytJord.dk - meddelelse vedrørende Jens Olsens Vej 13",
+      "journalDate": "2026-12-14T11:52:37",
+      "sagsnr": "GEO-2013-031155",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389701": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Dialog med rådgiver, jordflytningsanmeldelser, lbnr 124643 og 124650, Viborgvej 2",
+      "journalDate": "2026-12-14T11:12:48",
+      "sagsnr": "GEO-2013-029220",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389673": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Ansøgning Hotel Marselis",
+      "journalDate": "2026-12-14T11:12:26",
+      "sagsnr": "GEO-2015-007947",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389700": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fra regionen, Vedr. Trige Møllevej 134, 8380 Trige, Udgår inden kortlægning iht. jordforureningsloven",
+      "journalDate": "2026-12-14T10:50:51",
+      "sagsnr": "GEO-2026-005967",
+      "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389698": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Musvågevej 2 - orientering",
+      "journalDate": "2026-12-14T10:46:23",
+      "sagsnr": "GEO-2026-008106",
+      "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389694": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fra anmelder, oplysninger vedr jordflytning, lbnr 124644, havvandsindtag nær Mindet 1, Aarhusværket",
+      "journalDate": "2026-12-14T10:09:54",
+      "sagsnr": "GEO-2013-028664",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389693": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Beboer henvendelse søndag morgen d. 6. december om byggestøj fra Amtsyghuset, Tage Hansens Gade 33, 8000 Aarhus C 2026",
+      "journalDate": "2026-12-14T10:07:21",
+      "sagsnr": "GEO-2025-007328",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389692": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Billeder af ejendom efter rydning af sne - Jens Olsens Vej 13",
+      "journalDate": "2026-12-14T09:48:21",
+      "sagsnr": "GEO-2013-031155",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389691": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Bekræftelse på oprydning efter brand - Jens Olsens Vej 13, 8200 Aarhus N",
+      "journalDate": "2026-12-14T09:47:06",
+      "sagsnr": "GEO-2013-031155",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389690": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Tilbagemelding vedr. oprydning - brand - Jens Olsens Vej 13, 8200 Aarhus N",
+      "journalDate": "2026-12-14T09:45:50",
+      "sagsnr": "GEO-2013-031155",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389689": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Dialog med rådgiver, supp oplysninger vedr jordhåndtering, § 8-tilladelse, tilbygningen til plejehjem, Carl Blochs Gade 30",
+      "journalDate": "2026-12-14T09:38:07",
+      "sagsnr": "GEO-2013-033822",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389688": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Dialog med rådgiver, oplysninger  vedr jordhåndtering, § 8-tilladelse, tilbygningen til plejehjem, Carl Blochs Gade 30",
+      "journalDate": "2026-12-14T09:37:16",
+      "sagsnr": "GEO-2013-033822",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389687": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse om udskiftning eller nedlæggelse af brændeovn, Skovagervej 30, 8240 Risskov 2026",
+      "journalDate": "2026-12-14T09:16:47",
+      "sagsnr": "GEO-2026-009226",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389624": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Meningstilkendegivelse til Aarhus Byråd: En milliard til busserne – er der også plads til en lille elbus til byens ældre?",
+      "journalDate": "2026-12-11T09:42:29",
+      "sagsnr": "EMN-2026-000073",
+      "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura"
+    }
+  },
+  "id:389648": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Supplerende undersøgelse - notat - Musvågevej 2",
+      "journalDate": "2026-12-11T14:56:19",
+      "sagsnr": "GEO-2026-008106",
+      "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389647": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Udviklers del leverancer til plangrundlag, 2. udkast",
+      "journalDate": "2026-12-11T14:29:22",
+      "sagsnr": "GEO-2025-005887",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2"
+    }
+  },
+  "id:389646": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Ekstern - forundersøgelse for LP XXXX i Hårup Vest - ingen bemærkninger fra Aarhus Stift",
+      "journalDate": "2026-12-11T14:03:26",
+      "sagsnr": "GEO-2026-008850",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2"
+    }
+  },
+  "id:389645": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "RE: LP 1158 tal til boligprognose",
+      "journalDate": "2026-12-11T13:28:47",
+      "sagsnr": "GEO-2026-001558",
+      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM"
+    }
+  },
+  "id:389644": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "LYS1, mødereferat - Regnvandshåndtering",
+      "journalDate": "2026-12-11T13:02:16",
+      "sagsnr": "GEO-2023-003091",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 1"
+    }
+  },
+  "id:389640": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Afklaring - anmeldelser og prøvetagning - Jens Juuls Vej 38, Viby",
+      "journalDate": "2026-12-11T11:48:08",
+      "sagsnr": "GEO-2019-082777",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389639": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Supplerende oplysninger om prøvetagning af miler - Jens Juuls Vej 38, Viby",
+      "journalDate": "2026-12-11T11:47:10",
+      "sagsnr": "GEO-2019-082777",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389638": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Beskrivelse af prøvetagning af miler og håndtering - Jens Juuls Vej 38, Viby",
+      "journalDate": "2026-12-11T11:46:14",
+      "sagsnr": "GEO-2019-082777",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389637": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Beskrivelse af jordhåndtering af miler - Jens Juuls Vej 38, Viby - resultater af BL1-BL24",
+      "journalDate": "2026-12-11T11:42:47",
+      "sagsnr": "GEO-2019-082777",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389636": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Jens Juuls Vej 38, Viby - prøvetagning af miler - resultater af BL1-BL24",
+      "journalDate": "2026-12-11T11:41:46",
+      "sagsnr": "GEO-2019-082777",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389632": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fritagelse fra kommunal tømningsordning",
+      "journalDate": "2026-12-11T10:48:04",
+      "sagsnr": "GEO-2013-026468",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389628": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Vilkår 4 i udkast § 25-tilladelse  - samlede beskrivelse af arbejdspladsens indretning på Halmstadgade 3, 8200 Aarhus N.",
+      "journalDate": "2026-12-11T10:47:55",
+      "sagsnr": "GEO-2025-004629",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/VVM og Landskab"
+    }
+  },
+  "id:389629": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "ønske om møde med advokat_Haster! Vedrørende byggeri i Fredensgade",
+      "journalDate": "2026-12-11T10:29:48",
+      "sagsnr": "GEO-2024-000804",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389626": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Sv: Røg gener",
+      "journalDate": "2026-12-11T10:12:32",
+      "sagsnr": "GEO-2013-028680",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389623": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Udviklers referat fra opstartsmøde 2026.11.17",
+      "journalDate": "2026-12-11T09:34:59",
+      "sagsnr": "GEO-2026-008847",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2"
+    }
+  },
+  "id:389622": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse om støjgener fra Thyrasgade, 8360 Viby J, Ok Lade park 2026",
+      "journalDate": "2026-12-11T09:11:33",
+      "sagsnr": "GEO-2026-000067",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389621": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Udvikler sender et opfølgende spørgsmål til træregistreringen",
+      "journalDate": "2026-12-11T09:10:31",
+      "sagsnr": "GEO-2025-005887",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2"
+    }
+  },
+  "id:389620": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Udvikler fremsender den opdaterede levestedsundersøgelse - 2. udkast",
+      "journalDate": "2026-12-11T09:09:39",
+      "sagsnr": "GEO-2025-005887",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2"
+    }
+  },
+  "id:389619": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Re: Vedr.: Dyb lavfrekvent brummen",
+      "journalDate": "2026-12-11T09:08:09",
+      "sagsnr": "GEO-2026-008775",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389615": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "SV: Røg og lugtgener",
+      "journalDate": "2026-12-11T09:06:59",
+      "sagsnr": "GEO-2026-004494",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389614": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Røg fra Dan food",
+      "journalDate": "2026-12-11T09:06:48",
+      "sagsnr": "GEO-2026-004494",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389618": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Udvikler spørger til om de fortsat skal lave træregistrering",
+      "journalDate": "2026-12-11T09:05:33",
+      "sagsnr": "GEO-2025-005887",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2"
+    }
+  },
+  "id:389616": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse om byggestøj og generende musik fra byggepladsen Tove Ditlevsens Gade, 8240 Risskov 2026",
+      "journalDate": "2026-12-11T09:00:50",
+      "sagsnr": "GEO-2026-007849",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389617": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Landinspektørens opmåling af læhegn - fra udvikler",
+      "journalDate": "2026-12-11T09:00:30",
+      "sagsnr": "GEO-2025-005887",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2"
+    }
+  },
+  "id:389581": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Meningstilkendegivelse til Aarhus Byråd: Alternativ til Letbanens etape 2 – forslag om studietur til Cannes",
+      "journalDate": "2026-12-10T10:57:53",
+      "sagsnr": "EMN-2026-000073",
+      "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura"
+    }
+  },
+  "id:389595": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Foreløbige kantanalyser fra Sweco",
+      "journalDate": "2026-12-10T16:15:26",
+      "sagsnr": "GEO-2026-004819",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 1"
+    }
+  },
+  "id:389594": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Magnetfelt og opdatering på daginstitution",
+      "journalDate": "2026-12-10T16:09:50",
+      "sagsnr": "GEO-2026-004819",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 1"
+    }
+  },
+  "id:389593": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Paddenotat",
+      "journalDate": "2026-12-10T15:15:56",
+      "sagsnr": "GEO-2023-003262",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Plan og Byggeri/Lokalplanlægning og VVM"
+    }
+  },
+  "id:389592": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fra rådgiver, orientering om konstateret forurening ved tank, Otto Sverdrups Vej 1",
+      "journalDate": "2026-12-10T14:53:55",
+      "sagsnr": "GEO-2026-009164",
+      "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389590": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Kvittering fra Byg: Røggener, Gyldenkronesvej 39",
+      "journalDate": "2026-12-10T13:37:07",
+      "sagsnr": "GEO-2026-009070",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389589": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Tidsplan fra udvikler",
+      "journalDate": "2026-12-10T13:34:09",
+      "sagsnr": "GEO-2026-008634",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 1"
+    }
+  },
+  "id:389588": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Støj, antal etager",
+      "journalDate": "2026-12-10T13:31:11",
+      "sagsnr": "GEO-2025-004646",
+      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM"
+    }
+  },
+  "id:389587": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Spørgsmål til VVM-screening",
+      "journalDate": "2026-12-10T12:53:41",
+      "sagsnr": "GEO-2026-008192",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/VVM og Landskab"
+    }
+  },
+  "id:389586": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Håndtering af vandløb",
+      "journalDate": "2026-12-10T11:12:29",
+      "sagsnr": "GEO-2025-006246",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/VVM og Landskab"
+    }
+  },
+  "id:389585": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Høringssvar af Hasle Fysioterapi, ifm. Godkendelse af svømmebad",
+      "journalDate": "2026-12-10T11:09:15",
+      "sagsnr": "GEO-2026-006935",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389583": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "SV: Marselis Tunnel - støj fra pumper",
+      "journalDate": "2026-12-10T11:06:25",
+      "sagsnr": "GEO-2026-008775",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389582": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "VS: Røg gene fra Danfood",
+      "journalDate": "2026-12-10T11:01:35",
+      "sagsnr": "GEO-2026-004494",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389579": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Rapport AR-26-CG-26028721-01 vedr. Elysium Float - Floatpod att: Lars Brian Mortensen",
+      "journalDate": "2026-12-10T10:43:36",
+      "sagsnr": "GEO-2025-000707",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389577": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Mail fra trafikrådgiver vedr. korrespondance mellem rådgiver og Teknik og Miljø om vejprojekt",
+      "journalDate": "2026-12-10T10:20:34",
+      "sagsnr": "GEO-2021-039907",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Plan/Lokalplanlægning og VVM"
+    }
+  },
+  "id:389576": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Rådgiver fremsender status på afrapporteringen for projektet ved Mindet 6, 8000 Aarhus C",
+      "journalDate": "2026-12-10T09:33:08",
+      "sagsnr": "GEO-2016-028634",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389575": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fejl i høringssvar fra AAV",
+      "journalDate": "2026-12-10T08:46:53",
+      "sagsnr": "GEO-2026-007852",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389529": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Research enquiry on generative AI and city council requests",
+      "journalDate": "2026-12-09T13:22:22",
+      "sagsnr": "EMN-2026-003290",
+      "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura"
+    }
+  },
+  "id:389520": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Meningstilkendegivelse til Aarhus Byråd: Aarhus Sky-Link",
+      "journalDate": "2026-12-09T09:34:50",
+      "sagsnr": "EMN-2026-000073",
+      "ansvarligEnhed": "MBA-Byråd og Jura/Byrådsservice og Jura"
+    }
+  },
+  "id:389537": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Tangkrogen - Vandhåndteringsplanen status",
+      "journalDate": "2026-12-09T14:27:15",
+      "sagsnr": "GEO-2025-000717",
+      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM 2"
+    }
+  },
+  "id:389536": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Bemærkninger fra regionen - Junivej 39, 8210 Aarhus Vest",
+      "journalDate": "2026-12-09T14:24:09",
+      "sagsnr": "GEO-2026-008214",
+      "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389535": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Oplæg til oprensning - Junivej 39, 8210 Aarhus Vest",
+      "journalDate": "2026-12-09T14:09:12",
+      "sagsnr": "GEO-2026-008214",
+      "ansvarligEnhed": "MTM-By og Natur/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389534": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Svar fra projektudvikler vedr. overordnet tidsplan",
+      "journalDate": "2026-12-09T13:45:37",
+      "sagsnr": "GEO-2021-038341",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Plan/Lokalplanlægning og VVM"
+    }
+  },
+  "id:389533": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Sv: LP 1269 tilbagemelding vedr. flagermusrapport",
+      "journalDate": "2026-12-09T13:44:59",
+      "sagsnr": "GEO-2023-003096",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 1"
+    }
+  },
+  "id:389532": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Spørgsmål til projektet vedr. tryghed og belysning",
+      "journalDate": "2026-12-09T13:42:19",
+      "sagsnr": "GEO-2026-009135",
+      "ansvarligEnhed": "MTM-By og Natur/Byrum/Trafik og Vejdrift/Trafik"
+    }
+  },
+  "id:389531": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Korrespondance - Wilstergade 43 gadebelysning",
+      "journalDate": "2026-12-09T13:39:01",
+      "sagsnr": "GEO-2026-009133",
+      "ansvarligEnhed": "MTM-By og Natur/Byrum/Trafik og Vejdrift/Trafik"
+    }
+  },
+  "id:389530": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Wilstergade 43 gadebelysning",
+      "journalDate": "2026-12-09T13:38:06",
+      "sagsnr": "GEO-2026-009133",
+      "ansvarligEnhed": "MTM-By og Natur/Byrum/Trafik og Vejdrift/Trafik"
+    }
+  },
+  "id:389528": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Røggener, svar, Gyldenkronesvej 39",
+      "journalDate": "2026-12-09T12:39:58",
+      "sagsnr": "GEO-2026-009070",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389527": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Instrukser",
+      "journalDate": "2026-12-09T12:31:13",
+      "sagsnr": "GEO-2026-006935",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389526": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Kursusbeviser teknik 1",
+      "journalDate": "2026-12-09T12:29:26",
+      "sagsnr": "GEO-2026-006935",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389525": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Kuldeudbredelse - Koordinering",
+      "journalDate": "2026-12-09T12:15:32",
+      "sagsnr": "GEO-2026-007481",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/VVM og Landskab"
+    }
+  },
+  "id:389524": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Kort over planområde",
+      "journalDate": "2026-12-09T11:08:43",
+      "sagsnr": "GEO-2026-009112",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Proces og Jura"
+    }
+  },
+  "id:389523": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Plananmodning",
+      "journalDate": "2026-12-09T10:57:32",
+      "sagsnr": "GEO-2026-009112",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Proces og Jura"
+    }
+  },
+  "id:389522": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Mail fra Fællesrådet Aarhus K med et foreløbigt høringssvar/input samt ønske om møde",
+      "journalDate": "2026-12-09T10:23:56",
+      "sagsnr": "GEO-2023-000553",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Plan/Lokalplanlægning og VVM"
+    }
+  },
+  "id:389521": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Mail fra almen boligforening vedr. et bud på en tidsplan",
+      "journalDate": "2026-12-09T10:17:45",
+      "sagsnr": "GEO-2021-038341",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Plan/Lokalplanlægning og VVM"
+    }
+  },
+  "id:389519": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "SV: [EXT] Faktura til Skovrejsning.",
+      "journalDate": "2026-12-09T09:25:15",
+      "sagsnr": "GEO-2024-208449",
+      "ansvarligEnhed": "MTM-By og Natur/Byliv/Grønne Områder 1"
+    }
+  },
+  "id:389518": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Høring fra AAV, tilslutningstilladelse på fabrik til kødproduktion",
+      "journalDate": "2026-12-09T08:58:52",
+      "sagsnr": "GEO-2026-007852",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389517": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fra Kredsløb: Viby Varmecentral - Opfølgning BTR 2023 - boring tør",
+      "journalDate": "2026-12-09T08:57:40",
+      "sagsnr": "GEO-2017-049810",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389516": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "SV: Overskridelse af frit klor",
+      "journalDate": "2026-12-09T08:57:11",
+      "sagsnr": "GEO-2025-000711",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389515": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Rapport; Trafikafvikling Rymarken_Vandtårnsgrunden",
+      "journalDate": "2026-12-09T08:49:33",
+      "sagsnr": "GEO-2022-504722",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/Lokalplan 2"
+    }
+  },
+  "id:389483": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Rapport AR-26-CG-26111857-01 vedr. TheGym - Indendørs bassin att: Mia Sofia  Asmussen",
+      "journalDate": "2026-12-08T14:59:33",
+      "sagsnr": "GEO-2025-000711",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389482": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "8. december 2026: Bruger kvitterer for underskrevet brugeraftale",
+      "journalDate": "2026-12-08T14:11:36",
+      "sagsnr": "GEO-2026-008526",
+      "ansvarligEnhed": "MTM-By og Natur/Byliv/Grønne Områder"
+    }
+  },
+  "id:389481": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "klager melder om forbedring_SV: Tilbagemelding på støjklage angående byggeri syd for Trille Lucassens gade",
+      "journalDate": "2026-12-08T13:55:23",
+      "sagsnr": "GEO-2025-006707",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389478": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Aktindsigtsanmodning vedr. ejendomsforespørgsel Haslevej 12d, 8230 Aabyhøj",
+      "journalDate": "2026-12-08T11:52:39",
+      "sagsnr": "GEO-2013-033918",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Jord og Grundvand"
+    }
+  },
+  "id:389477": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "8. december 2026: bruger orienterer om at træet er beskyttet mod skader, inkl foto.",
+      "journalDate": "2026-12-08T11:13:37",
+      "sagsnr": "GEO-2026-008526",
+      "ansvarligEnhed": "MTM-By og Natur/Byliv/Grønne Områder"
+    }
+  },
+  "id:389476": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "30. november 2026: Bruger spørger om brugeraftalen skal afvente vandmiljøtilladelsen",
+      "journalDate": "2026-12-08T11:12:58",
+      "sagsnr": "GEO-2026-008526",
+      "ansvarligEnhed": "MTM-By og Natur/Byliv/Grønne Områder"
+    }
+  },
+  "id:389474": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "oplysninger på ejer_Re: Klage over friture- og lugtgener fra Poké Poké – Frederiks Allé 120, st., Aarhus C",
+      "journalDate": "2026-12-08T10:11:48",
+      "sagsnr": "GEO-2026-009021",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389473": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "kontakt oplysning på ejer og lejer samt billeder_Re: Klage over friture- og lugtgener fra Poké Poké – Frederiks Allé 120, st., Aarhus C",
+      "journalDate": "2026-12-08T10:11:07",
+      "sagsnr": "GEO-2026-009021",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389472": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Henvendelse gener fra akustiske lydfyr ved Vesterbro torv, 8000 Aarhus C 2026",
+      "journalDate": "2026-12-08T09:52:37",
+      "sagsnr": "GEO-2026-000067",
+      "ansvarligEnhed": "MTM-By og Natur/Klima og Energi/Virksomheder"
+    }
+  },
+  "id:389471": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "HASTER – Opfølgning på S2026-28704  S2026-29988 – Bytoften Manglende tilsyn, alvorlige støjgener 2026",
+      "journalDate": "2026-12-08T09:16:51",
+      "sagsnr": "GEO-2023-003956",
+      "ansvarligEnhed": "MTM-Forvaltningschef/Natur og Miljø/Virksomheder"
+    }
+  },
+  "id:389470": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "grundkort leveret",
+      "journalDate": "2026-12-08T09:06:36",
+      "sagsnr": "GEO-2025-005922",
+      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM"
+    }
+  },
+  "id:389469": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Spørgsmål fra ansøger",
+      "journalDate": "2026-12-08T09:04:11",
+      "sagsnr": "GEO-2026-005130",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/VVM og Landskab"
+    }
+  },
+  "id:389468": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Baggrundsnotater plangrundlag",
+      "journalDate": "2026-12-08T09:03:35",
+      "sagsnr": "GEO-2025-005922",
+      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM"
+    }
+  },
+  "id:389467": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Fuldmagter",
+      "journalDate": "2026-12-08T09:01:12",
+      "sagsnr": "GEO-2025-007592",
+      "ansvarligEnhed": "MTM-By og Natur/Plan/VVM og Landskab"
+    }
+  },
+  "id:389466": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "orientering om levering",
+      "journalDate": "2026-12-08T08:54:03",
+      "sagsnr": "GEO-2025-005922",
+      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM"
+    }
+  },
+  "id:389465": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "udskudt levering af baggrundsmateriale",
+      "journalDate": "2026-12-08T08:52:37",
+      "sagsnr": "GEO-2025-005922",
+      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM"
+    }
+  },
+  "id:389464": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Trafiknotat og varelevering EFG",
+      "journalDate": "2026-12-08T08:51:39",
+      "sagsnr": "GEO-2025-005922",
+      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM"
+    }
+  },
+  "id:389463": {
+    "first_seen": "2026-12-17T14:57:24.435468+01:00",
+    "last_seen": "2026-12-17T14:57:24.435468+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Regnvandhåndteringsplan EFG",
+      "journalDate": "2026-12-08T08:40:51",
+      "sagsnr": "GEO-2025-005922",
+      "ansvarligEnhed": "MTM-By og Natur/Plan og Byggeri/Plan og VVM"
+    }
   }
 }
