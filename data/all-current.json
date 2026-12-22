@@ -1,5 +1,50 @@
 [
   {
+    "id": 389995,
+    "dokumentidentifikation": "EMN-2024-032923/17",
+    "dokumenttitel": "Antwort von Verkehrsminister Claus Ruhe Madsen auf unser gemeinsames Schreiben / Svar fra transportminister Claus Ruhe Madsen på vores fælles brev",
+    "dokumentnr": "16655046",
+    "brevdato": "2026-12-18T00:00:00",
+    "journalDate": "2026-12-21T13:19:59",
+    "sagsnr": "EMN-2024-032923",
+    "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Erhverv og Bæredygtig Udvikling",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-21",
+    "_status": "new"
+  },
+  {
+    "id": 389994,
+    "dokumentidentifikation": "EMN-2026-015108/1",
+    "dokumenttitel": "Henvendelse fra Midtbyens Fællesråd vedr. beredskab",
+    "dokumentnr": "16654304",
+    "brevdato": "2026-12-21T00:00:00",
+    "journalDate": "2026-12-21T11:31:13",
+    "sagsnr": "EMN-2026-015108",
+    "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-21",
+    "_status": "new"
+  },
+  {
+    "id": 389993,
+    "dokumentidentifikation": "EMN-2024-028839/212",
+    "dokumenttitel": "Sv: Ansøgning til Den grønne investeringspulje",
+    "dokumentnr": "16650448",
+    "brevdato": "2026-12-18T11:27:30",
+    "journalDate": "2026-12-18T11:54:10",
+    "sagsnr": "EMN-2024-028839",
+    "ansvarligEnhed": "MBA-Sekretariat Erhverv og Kommunikation/Erhverv og Bæredygtig Udvikling",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-18",
+    "_status": "new"
+  },
+  {
     "id": 389965,
     "dokumentidentifikation": "GEO-2026-007881/18",
     "dokumenttitel": "Spørgsmål fra ansøger ift. projektoplysninger",
@@ -11,8 +56,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389964,
@@ -26,8 +70,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389962,
@@ -41,8 +84,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389963,
@@ -56,8 +98,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389961,
@@ -71,8 +112,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389960,
@@ -86,8 +126,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389959,
@@ -101,8 +140,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389958,
@@ -116,8 +154,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389957,
@@ -131,8 +168,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389956,
@@ -146,8 +182,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389955,
@@ -161,8 +196,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389954,
@@ -176,8 +210,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
-    "_status": "new"
+    "_queried_date": "2026-12-18"
   },
   {
     "id": 389953,
@@ -191,7 +224,21 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-18",
+    "_queried_date": "2026-12-18"
+  },
+  {
+    "id": 389986,
+    "dokumentidentifikation": "EMN-2026-000070/71",
+    "dokumenttitel": "Glædelig jul fra Erhverv Aarhus",
+    "dokumentnr": "16646878",
+    "brevdato": "2026-12-17T00:00:00",
+    "journalDate": "2026-12-17T13:42:34",
+    "sagsnr": "EMN-2026-000070",
+    "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA",
+    "dokumenttype": "Indgående",
+    "_department": "MBA-",
+    "_department_name": "Borgmesterens Afdeling",
+    "_queried_date": "2026-12-17",
     "_status": "new"
   },
   {
@@ -206,8 +253,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389937,
@@ -221,8 +267,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389935,
@@ -236,8 +281,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389936,
@@ -251,8 +295,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389934,
@@ -266,8 +309,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389933,
@@ -281,8 +323,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389932,
@@ -296,8 +337,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389931,
@@ -311,8 +351,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389930,
@@ -326,8 +365,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389929,
@@ -341,8 +379,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389928,
@@ -356,8 +393,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389927,
@@ -371,8 +407,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389926,
@@ -386,8 +421,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389925,
@@ -401,8 +435,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-17",
-    "_status": "new"
+    "_queried_date": "2026-12-17"
   },
   {
     "id": 389920,
@@ -416,8 +449,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-16",
-    "_status": "new"
+    "_queried_date": "2026-12-16"
   },
   {
     "id": 389919,
@@ -431,8 +463,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-16",
-    "_status": "new"
+    "_queried_date": "2026-12-16"
   },
   {
     "id": 389918,
@@ -446,8 +477,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-16",
-    "_status": "new"
+    "_queried_date": "2026-12-16"
   },
   {
     "id": 389818,
@@ -531,8 +561,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-16",
-    "_status": "new"
+    "_queried_date": "2026-12-16"
   },
   {
     "id": 389916,
@@ -546,8 +575,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-16",
-    "_status": "new"
+    "_queried_date": "2026-12-16"
   },
   {
     "id": 389915,
@@ -561,8 +589,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-16",
-    "_status": "new"
+    "_queried_date": "2026-12-16"
   },
   {
     "id": 389815,
@@ -604,8 +631,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-16",
-    "_status": "new"
+    "_queried_date": "2026-12-16"
   },
   {
     "id": 389736,
@@ -703,8 +729,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-15",
-    "_status": "new"
+    "_queried_date": "2026-12-15"
   },
   {
     "id": 389742,
@@ -732,8 +757,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-15",
-    "_status": "new"
+    "_queried_date": "2026-12-15"
   },
   {
     "id": 389741,
@@ -859,8 +883,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-15",
-    "_status": "new"
+    "_queried_date": "2026-12-15"
   },
   {
     "id": 389909,
@@ -874,8 +897,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-15",
-    "_status": "new"
+    "_queried_date": "2026-12-15"
   },
   {
     "id": 389908,
@@ -889,8 +911,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-15",
-    "_status": "new"
+    "_queried_date": "2026-12-15"
   },
   {
     "id": 389907,
@@ -904,8 +925,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-15",
-    "_status": "new"
+    "_queried_date": "2026-12-15"
   },
   {
     "id": 389906,
@@ -919,8 +939,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-15",
-    "_status": "new"
+    "_queried_date": "2026-12-15"
   },
   {
     "id": 389905,
@@ -934,8 +953,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-15",
-    "_status": "new"
+    "_queried_date": "2026-12-15"
   },
   {
     "id": 389730,
@@ -977,8 +995,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-15",
-    "_status": "new"
+    "_queried_date": "2026-12-15"
   },
   {
     "id": 389729,
@@ -1272,8 +1289,7 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-14",
-    "_status": "new"
+    "_queried_date": "2026-12-14"
   },
   {
     "id": 389707,
@@ -1945,7 +1961,6 @@
     "dokumenttype": "Indgående",
     "_department": "MTM-",
     "_department_name": "Teknik og Miljø",
-    "_queried_date": "2026-12-14",
-    "_status": "new"
+    "_queried_date": "2026-12-14"
   }
 ]
