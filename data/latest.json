@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22T15:47:01.895453+01:00",
+  "generated_at": "2026-12-23T15:38:13.935312+01:00",
   "timezone": "Europe/Copenhagen",
   "window_days": 10,
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-22",
+  "window_start": "2026-12-14",
+  "window_end": "2026-12-23",
   "departments": {
     "MBA-": {
       "name": "Borgmesterens Afdeling",
-      "fetched_unique_posts_in_window": 14,
-      "new_or_changed_posts": 4
+      "fetched_unique_posts_in_window": 15,
+      "new_or_changed_posts": 1
     },
     "MTM-": {
       "name": "Teknik og Miljø",
@@ -20,8 +20,20 @@
     {
       "department": "MBA-",
       "department_name": "Borgmesterens Afdeling",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-23",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-22",
+      "count": 1
     },
     {
       "department": "MTM-",
@@ -124,79 +136,22 @@
       "department_name": "Teknik og Miljø",
       "date": "2026-12-14",
       "count": 53
-    },
-    {
-      "department": "MBA-",
-      "department_name": "Borgmesterens Afdeling",
-      "date": "2026-12-13",
-      "count": 0
-    },
-    {
-      "department": "MTM-",
-      "department_name": "Teknik og Miljø",
-      "date": "2026-12-13",
-      "count": 0
     }
   ],
   "new_or_changed": [
     {
-      "id": 389995,
-      "dokumentidentifikation": "EMN-2024-032923/17",
-      "dokumenttitel": "Antwort von Verkehrsminister Claus Ruhe Madsen auf unser gemeinsames Schreiben / Svar fra transportminister Claus Ruhe Madsen på vores fælles brev",
-      "dokumentnr": "16655046",
+      "id": 389996,
+      "dokumentidentifikation": "EMN-2026-000070/72",
+      "dokumenttitel": "Julehilsen fra FOA Århus",
+      "dokumentnr": "16656941",
       "brevdato": "2026-12-18T00:00:00",
-      "journalDate": "2026-12-21T13:19:59",
-      "sagsnr": "EMN-2024-032923",
-      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Erhverv og Bæredygtig Udvikling",
-      "dokumenttype": "Indgående",
-      "_department": "MBA-",
-      "_department_name": "Borgmesterens Afdeling",
-      "_queried_date": "2026-12-21",
-      "_status": "new"
-    },
-    {
-      "id": 389994,
-      "dokumentidentifikation": "EMN-2026-015108/1",
-      "dokumenttitel": "Henvendelse fra Midtbyens Fællesråd vedr. beredskab",
-      "dokumentnr": "16654304",
-      "brevdato": "2026-12-21T00:00:00",
-      "journalDate": "2026-12-21T11:31:13",
-      "sagsnr": "EMN-2026-015108",
-      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA",
-      "dokumenttype": "Indgående",
-      "_department": "MBA-",
-      "_department_name": "Borgmesterens Afdeling",
-      "_queried_date": "2026-12-21",
-      "_status": "new"
-    },
-    {
-      "id": 389993,
-      "dokumentidentifikation": "EMN-2024-028839/212",
-      "dokumenttitel": "Sv: Ansøgning til Den grønne investeringspulje",
-      "dokumentnr": "16650448",
-      "brevdato": "2026-12-18T11:27:30",
-      "journalDate": "2026-12-18T11:54:10",
-      "sagsnr": "EMN-2024-028839",
-      "ansvarligEnhed": "MBA-Sekretariat Erhverv og Kommunikation/Erhverv og Bæredygtig Udvikling",
-      "dokumenttype": "Indgående",
-      "_department": "MBA-",
-      "_department_name": "Borgmesterens Afdeling",
-      "_queried_date": "2026-12-18",
-      "_status": "new"
-    },
-    {
-      "id": 389986,
-      "dokumentidentifikation": "EMN-2026-000070/71",
-      "dokumenttitel": "Glædelig jul fra Erhverv Aarhus",
-      "dokumentnr": "16646878",
-      "brevdato": "2026-12-17T00:00:00",
-      "journalDate": "2026-12-17T13:42:34",
+      "journalDate": "2026-12-22T10:52:54",
       "sagsnr": "EMN-2026-000070",
       "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA",
       "dokumenttype": "Indgående",
       "_department": "MBA-",
       "_department_name": "Borgmesterens Afdeling",
-      "_queried_date": "2026-12-17",
+      "_queried_date": "2026-12-22",
       "_status": "new"
     }
   ],
