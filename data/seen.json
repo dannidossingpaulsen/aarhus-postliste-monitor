@@ -25161,7 +25161,7 @@
   },
   "id:389995": {
     "first_seen": "2026-12-22T15:47:01.895453+01:00",
-    "last_seen": "2026-12-28T18:28:37.294902+01:00",
+    "last_seen": "2026-12-29T16:36:11.679831+01:00",
     "fingerprint": {
       "dokumenttitel": "Antwort von Verkehrsminister Claus Ruhe Madsen auf unser gemeinsames Schreiben / Svar fra transportminister Claus Ruhe Madsen på vores fælles brev",
       "journalDate": "2026-12-21T13:19:59",
@@ -25171,7 +25171,7 @@
   },
   "id:389994": {
     "first_seen": "2026-12-22T15:47:01.895453+01:00",
-    "last_seen": "2026-12-28T18:28:37.294902+01:00",
+    "last_seen": "2026-12-29T16:36:11.679831+01:00",
     "fingerprint": {
       "dokumenttitel": "Henvendelse fra Midtbyens Fællesråd vedr. beredskab",
       "journalDate": "2026-12-21T11:31:13",
@@ -25201,12 +25201,32 @@
   },
   "id:389996": {
     "first_seen": "2026-12-23T15:38:13.935312+01:00",
-    "last_seen": "2026-12-28T18:28:37.294902+01:00",
+    "last_seen": "2026-12-29T16:36:11.679831+01:00",
     "fingerprint": {
       "dokumenttitel": "Julehilsen fra FOA Århus",
       "journalDate": "2026-12-22T10:52:54",
       "sagsnr": "EMN-2026-000070",
       "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA"
+    }
+  },
+  "id:390000": {
+    "first_seen": "2026-12-29T16:36:11.679831+01:00",
+    "last_seen": "2026-12-29T16:36:11.679831+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Julehilsen 2026 fra Samsø Kommune",
+      "journalDate": "2026-12-28T09:27:16",
+      "sagsnr": "EMN-2026-000070",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA"
+    }
+  },
+  "id:389997": {
+    "first_seen": "2026-12-29T16:36:11.679831+01:00",
+    "last_seen": "2026-12-29T16:36:11.679831+01:00",
+    "fingerprint": {
+      "dokumenttitel": "Aktindsigt – kommunens køb af ingeniør-, arkitekt- og teknisk rådgivning",
+      "journalDate": "2026-12-23T13:29:30",
+      "sagsnr": "AKT-2026-002390",
+      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Kommunikation og Fælles Platforme"
     }
   }
 }
