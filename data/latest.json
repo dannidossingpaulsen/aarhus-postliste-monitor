@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T16:36:11.679831+01:00",
+  "generated_at": "2026-12-30T15:51:54.534188+01:00",
   "timezone": "Europe/Copenhagen",
   "window_days": 10,
-  "window_start": "2026-12-20",
-  "window_end": "2026-12-29",
+  "window_start": "2026-12-21",
+  "window_end": "2026-12-30",
   "departments": {
     "MBA-": {
       "name": "Borgmesterens Afdeling",
       "fetched_unique_posts_in_window": 5,
-      "new_or_changed_posts": 2
+      "new_or_changed_posts": 0
     },
     "MTM-": {
       "name": "Teknik og Miljø",
@@ -17,6 +17,18 @@
     }
   },
   "checked_dates": [
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-30",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-30",
+      "count": 0
+    },
     {
       "department": "MBA-",
       "department_name": "Borgmesterens Afdeling",
@@ -124,52 +136,9 @@
       "department_name": "Teknik og Miljø",
       "date": "2026-12-21",
       "count": 0
-    },
-    {
-      "department": "MBA-",
-      "department_name": "Borgmesterens Afdeling",
-      "date": "2026-12-20",
-      "count": 0
-    },
-    {
-      "department": "MTM-",
-      "department_name": "Teknik og Miljø",
-      "date": "2026-12-20",
-      "count": 0
     }
   ],
-  "new_or_changed": [
-    {
-      "id": 390000,
-      "dokumentidentifikation": "EMN-2026-000070/75",
-      "dokumenttitel": "Julehilsen 2026 fra Samsø Kommune",
-      "dokumentnr": "16659248",
-      "brevdato": "2026-12-22T00:00:00",
-      "journalDate": "2026-12-28T09:27:16",
-      "sagsnr": "EMN-2026-000070",
-      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Sekretariat, Projekt og Analyse/Sekretariat BA",
-      "dokumenttype": "Indgående",
-      "_department": "MBA-",
-      "_department_name": "Borgmesterens Afdeling",
-      "_queried_date": "2026-12-28",
-      "_status": "new"
-    },
-    {
-      "id": 389997,
-      "dokumentidentifikation": "AKT-2026-002390/1",
-      "dokumenttitel": "Aktindsigt – kommunens køb af ingeniør-, arkitekt- og teknisk rådgivning",
-      "dokumentnr": "16658786",
-      "brevdato": "2026-12-18T00:00:00",
-      "journalDate": "2026-12-23T13:29:30",
-      "sagsnr": "AKT-2026-002390",
-      "ansvarligEnhed": "MBA-Sekretariat, Erhverv og Organisation/Kommunikation og Fælles Platforme",
-      "dokumenttype": "Indgående",
-      "_department": "MBA-",
-      "_department_name": "Borgmesterens Afdeling",
-      "_queried_date": "2026-12-23",
-      "_status": "new"
-    }
-  ],
+  "new_or_changed": [],
   "errors": [],
   "technical_status": "ok"
 }
