@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T15:51:54.534188+01:00",
+  "generated_at": "2026-12-31T16:02:35.639402+01:00",
   "timezone": "Europe/Copenhagen",
   "window_days": 10,
-  "window_start": "2026-12-21",
-  "window_end": "2026-12-30",
+  "window_start": "2026-12-22",
+  "window_end": "2026-12-31",
   "departments": {
     "MBA-": {
       "name": "Borgmesterens Afdeling",
-      "fetched_unique_posts_in_window": 5,
+      "fetched_unique_posts_in_window": 3,
       "new_or_changed_posts": 0
     },
     "MTM-": {
@@ -20,6 +20,18 @@
     {
       "department": "MBA-",
       "department_name": "Borgmesterens Afdeling",
+      "date": "2026-12-31",
+      "count": 0
+    },
+    {
+      "department": "MTM-",
+      "department_name": "Teknik og Miljø",
+      "date": "2026-12-31",
+      "count": 0
+    },
+    {
+      "department": "MBA-",
+      "department_name": "Borgmesterens Afdeling",
       "date": "2026-12-30",
       "count": 0
     },
@@ -123,18 +135,6 @@
       "department": "MTM-",
       "department_name": "Teknik og Miljø",
       "date": "2026-12-22",
-      "count": 0
-    },
-    {
-      "department": "MBA-",
-      "department_name": "Borgmesterens Afdeling",
-      "date": "2026-12-21",
-      "count": 2
-    },
-    {
-      "department": "MTM-",
-      "department_name": "Teknik og Miljø",
-      "date": "2026-12-21",
       "count": 0
     }
   ],
